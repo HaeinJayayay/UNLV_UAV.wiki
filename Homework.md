@@ -21,3 +21,8 @@
 https://www.markdownguide.org/cheat-sheet/
 
 참고
+
+
+```python
+print("Hello world")
+```
