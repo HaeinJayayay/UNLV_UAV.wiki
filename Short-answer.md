@@ -1,6 +1,5 @@
 1. What are some of the different names used to describe UAVs/UAS?
-<br>radio controlled vehicle, remotely piloted vehicle, drone, etcetera.
-<BR?
+<br>**radio controlled vehicle, remotely piloted vehicle, drone, etcetera.**
 2. What are the different types and sizes of UAVs/UAS described in the lecture?
 <br>There are fixed wing, VTOL, hybrid, aerostat in types and Large, Medium, small, micro size.
 3. What are some of the key topics covered on the FAA drone certification test?
